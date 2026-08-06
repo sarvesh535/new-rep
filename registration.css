@@ -1,0 +1,68 @@
+
+<html>
+<head>
+<title>Registration Form</title>
+<style>
+body
+{
+	font-size:27px;
+	background-color: lightblue;
+	border :1px solid black;
+	border-radius :10px;
+	border-width :1px;
+	margin :auto;
+	display: center;
+	width: 700px;
+	height: 650px;
+	text-align:left;
+}
+#a{
+	width:100px;
+	border-radius:10px;
+	height:40px;
+	font-size: 20px;
+}
+#b{
+	width:100px;
+	border-radius:10px;
+	height:40px;
+	font-size: 20px;
+}
+</style>
+</head>
+<center>
+<h1> Registration Form</h1>
+<form action ="Registration" method="GET">
+<label>First Name</label>
+<input type="text" name="Fname"><br><br>
+<label>Last Name</label>
+<input type="text" name="Lname"><br><br>
+<label>Date of Birth</label>
+<input type="date" name="dob"><br><br>
+<label>Email</label>
+<input type="email" name="email"><br><br>
+<label>Gender</label>
+<input type="radio" name="gender">Male</input>
+<input type="radio" name="gender">Female</input>
+<br><br>
+<label>phone</label>
+<input type="number" name="phno"><br><br>
+<label>Address</label>
+<input type="text area" rows= 5cols name="addr"><br><br>
+<label>Branch</label>
+<select name="Ops">
+<option value=05>CSE</option>
+<option value=66>CSM</option>
+<option value=02>EEE</option>
+<option value=04>ECE</option>
+</select>
+<br><br>
+<button type="submit" id="a">submit
+</button>
+<button type="reset" id="b">reset
+</button>
+</form>
+</center>
+</body>
+</html>
+
